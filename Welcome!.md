@@ -4,7 +4,4 @@ A video tutorial explaining basic functionalities and the pipeline of MSbrowser 
 
 Constructive feedback is much appreciated!
 
-Best wishes,
-
-Torben
-
+T
