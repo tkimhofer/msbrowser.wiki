@@ -9,7 +9,7 @@ if (!requireNamespace("devtools", quietly = TRUE))
 devtools::install_github(repo='tkimhofer/msbrowser')
 ```
 
-A **video tutorial** explaining basic functionalities and the pipeline of **MSbrowser** can be found here:
+A **video tutorial** explaining basic functionalities and the pipeline of **MSbrowser** is available at (tbd).
 
 
 As always, constructive feedback is much appreciated! Please use the __Issues tab__ on GitHub (https://github.com/tkimhofer/msbrowser/issues) to log and track issues and improvements or to request additional functionalities.
