@@ -1,4 +1,13 @@
-Welcome to the MSbrowser wiki!
+Welcome to the **MSbrowser** wiki!
+
+The application can be downloaded as an **R package** with the following commands:
+
+```r
+if (!requireNamespace("devtools", quietly = TRUE))
+    install.packages("devtools")
+
+devtools::install_github(repo='tkimhofer/msbrowser')
+```
 
 A **video tutorial** explaining basic functionalities and the pipeline of **MSbrowser** can be found here:
 
