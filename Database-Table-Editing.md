@@ -1,6 +1,7 @@
 The database option for the selection of a spectral area is build on a text file in csv format: **signalDB.csv**. Personalisation of the database input options can be performed with the following steps after closing MSbrowser:
 
 1. **Locate signalDB.csv on your computer**
+
 Locate the database file with the following R command
 ```R
 system.file(file.path('extdata', 'signalDB.csv', fsep=.Platform$file.sep), package='msbrowser')
