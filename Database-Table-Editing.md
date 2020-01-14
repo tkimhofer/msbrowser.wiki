@@ -18,4 +18,4 @@ The database option for the selection of a spectral area is build on a text file
 
    Save the spreadsheet in csv format at the same folder location and with the same name: **signalDB.csv**
 
-*It is planned to integrate future MSbrowser versions with spectral databases that run locally, please feel free to [get in touch](mailto:torben.kimhofer@murdoch.edu.au) if you would like to get involved in this development** 
+*It is planned to integrate future MSbrowser versions with spectral databases that run locally, please feel free to [get in touch](mailto:torben.kimhofer@murdoch.edu.au), if you would like to get involved in this development* 
