@@ -14,8 +14,8 @@ The database option for the selection of a spectral area is build on a text file
 
    The spreadsheet rows can edited, removed and new rows can be added to change the compounds that show up in the    MSbrowswer database option. It is important that the the column structures (header names and column order) remain as they are, since these link with the graphical user interface (UI) structure. Rows starting with # indicate comments and these will not be considered for the UI (so please feel free to include compound comments if required).
 
-4. Save file**
+4. **Save file**
 
-   Save the spreadsheet in csv format at the same folder location and with the same name: **signalDB.csv**
+   Save the spreadsheet in csv format at the same folder location and with the same name: **signalDB.csv**. MSbrowser can not be started, any performed edits are displayed under the database option of the target area selection.
 
 *It is planned to integrate future MSbrowser versions with spectral databases that run locally, please feel free to get in touch, if you would like to get involved in this development.* 
