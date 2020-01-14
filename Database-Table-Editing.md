@@ -1,4 +1,6 @@
-The database option for the selection of a spectral area is build on a text file in csv format: **signalDB.csv**. Personalisation of the database input options can be performed with the following steps after closing MSbrowser:
+The database option for the selection of a spectral area is build on a text file in csv format: signalDB.csv. 
+
+Personalisation of the database input options can be performed with the following steps after closing MSbrowser:
 
 1. **Locate database table file**
 
@@ -22,5 +24,5 @@ The database option for the selection of a spectral area is build on a text file
    Save the spreadsheet in csv format at the same folder location and with the same name: **signalDB.csv**. MSbrowser can not be started, any performed edits are displayed under the database option of the target area selection.
 
 
-
+___
 *It is planned to integrate future MSbrowser versions with spectral databases that run locally. If you would like to get involved in this development, please feel free to get in touch using the email-link below.* 
