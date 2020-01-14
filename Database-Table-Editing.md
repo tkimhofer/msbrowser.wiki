@@ -23,4 +23,4 @@ The database option for the selection of a spectral area is build on a text file
 
 
 
-*It is planned to integrate future MSbrowser versions with spectral databases that run locally. If you would like to get involved in this development, please feel free to get in touch using the email link in the footer of this page.* 
+*It is planned to integrate future MSbrowser versions with spectral databases that run locally. If you would like to get involved in this development, please feel free to get in touch using the email link below.* 
